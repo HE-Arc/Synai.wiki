@@ -2,3 +2,4 @@
 * [Web API Reference](https://developer.spotify.com/documentation/web-api/)
 * [Web API Reference Beta](https://developer.spotify.com/documentation/web-api/reference-beta/)
 * [Web API - guide d'autorisation](https://developer.spotify.com/documentation/general/guides/authorization-guide/)
+* [Django Auth via spotify](https://kholinlabs.com/django-authentication-via-google-deezer-and-spotify)
